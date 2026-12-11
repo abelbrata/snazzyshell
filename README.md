@@ -14,7 +14,7 @@ This is an early prototype.
 <p align="center"><img src="docs/taskbar.png" alt="The SnazzyShell bar: Start button, quick launch, window buttons, notification area and clock"></p>
 
 <p align="center">
-  <img src="docs/start-menu.png" height="352" alt="The Start menu">
+  <img src="docs/start.png" height="352" alt="The Start menu">
   &nbsp;
   <img src="docs/pinball.png" height="352" alt="Pinball: the Orbit Station table">
 </p>
