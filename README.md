@@ -9,6 +9,18 @@ the native taskbar back.
 
 This is an early prototype.
 
+## Screenshots
+
+<p align="center"><img src="docs/taskbar.png" alt="The SnazzyShell bar: Start button, quick launch, window buttons, notification area and clock"></p>
+
+<p align="center">
+  <img src="docs/start-menu.png" height="520" alt="The Start menu with Programs open">
+  &nbsp;
+  <img src="docs/pinball.png" height="352" alt="Pinball: the Orbit Station table">
+</p>
+
+<p align="center"><img src="docs/games.png" width="640" alt="Mines, Snow Dash and Klondike side by side"></p>
+
 ## What works
 
 - A bar docked to the bottom of the primary screen that reserves its own space,
